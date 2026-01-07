@@ -2,7 +2,11 @@
 
 A real-time, multi-player Texas Hold'em poker platform built for local networks. No internet required, no trackers—just pure vibes and big blinds. Designed for LAN parties and local meetups where you want a smooth, modern poker experience on your own hardware.
 
-![Vibe Poker Screenshot](https://via.placeholder.com/800x450.png?text=Vibe+Poker+UI) *Replace with actual screenshot*
+<p align="center">
+  <img src="./assets/screenshot_lobby.png" alt="Lobby Screen" width="250">
+  <img src="./assets/screenshot_game.png" alt="Game Screen" width="250">
+  <img src="./assets/screenshot_showdown.png" alt="Showdown Screen" width="250">
+</p>
 
 ## ✨ Features
 
